@@ -15,7 +15,7 @@ const translations = {
     metaDescription: 'Official docs for Gajae-Code (gjc): crisp interviews, resilient plans, tmux-native execution, durable verification.',
     subtitle: 'A red-claw coding-agent harness',
     desc: ['Crisp interviews, resilient plans, tmux-native execution.', 'deep-interview plans, ralplan critiques, ultragoal verifies.'],
-    getStarted: 'Get Started', docs: 'View Docs', different: 'What Gajae-Code Adds',
+    getStarted: 'Get Started', docs: 'View Docs', downloadLabel: 'Download Desktop', different: 'What Gajae-Code Adds',
     features: [
       ['One useful loop', 'deep-interview → ralplan → ultragoal. A compact method, not a sprawling skill zoo.'],
       ['tmux-native execution', 'gjc --tmux runs work in a real tmux session, with optional Git worktree isolation.'],
@@ -32,7 +32,7 @@ const translations = {
     metaDescription: 'Gajae-Code(gjc) 공식 문서. 또렷한 인터뷰, 견고한 계획, tmux 네이티브 실행, 지속 가능한 검증.',
     subtitle: 'red-claw 코딩 에이전트 하네스',
     desc: ['또렷한 인터뷰, 견고한 계획, tmux 네이티브 실행.', 'deep-interview가 계획하고, ralplan이 비평하고, ultragoal이 검증합니다.'],
-    getStarted: '시작하기', docs: '문서 보기', different: 'Gajae-Code가 더하는 것',
+    getStarted: '시작하기', docs: '문서 보기', downloadLabel: '데스크톱 다운로드', different: 'Gajae-Code가 더하는 것',
     features: [
       ['하나의 쓸모 있는 루프', 'deep-interview → ralplan → ultragoal. 산만한 스킬 더미가 아니라 단단한 방법 하나.'],
       ['tmux 네이티브 실행', 'gjc --tmux는 실제 tmux 세션에서 작업을 돌리고, Git worktree 격리도 선택할 수 있습니다.'],
@@ -48,7 +48,7 @@ const translations = {
     metaTitle: 'Gajae-Code - red-claw 编码智能体 harness',
     metaDescription: 'Gajae-Code(gjc) 官方文档：清晰的访谈、稳健的计划、tmux 原生执行、持久的验证。',
     subtitle: 'red-claw 编码智能体 harness', desc: ['清晰的访谈、稳健的计划、tmux 原生执行。', 'deep-interview 规划，ralplan 评审，ultragoal 验证。'],
-    getStarted: '开始使用', docs: '查看文档', different: 'Gajae-Code 提供什么',
+    getStarted: '开始使用', docs: '查看文档', downloadLabel: '下载桌面版', different: 'Gajae-Code 提供什么',
     features: [['一个有用的循环', 'deep-interview → ralplan → ultragoal，紧凑的方法而非庞杂的 skill 堆。'], ['tmux 原生执行', 'gjc --tmux 在真实 tmux 会话中运行，可选 Git worktree 隔离。'], ['角色智能体', 'executor、architect、planner、critic 各司其职，关键处只读评审。'], ['持久验证', 'ultragoal 跟踪目标，贯穿实现、修订、验证与证据汇总。']],
     pipeline: '工作循环', pipelineDesc: '厘清意图、评审计划，再把工作推进到可验证的证据。',
     steps: [['deep-interview', '厘清意图'], ['ralplan', '评审计划'], ['ultragoal', '实现与验证'], ['team', '可选并行 worker']],
@@ -59,7 +59,7 @@ const translations = {
     metaTitle: 'Gajae-Code - red-claw コーディングエージェント harness',
     metaDescription: 'Gajae-Code(gjc) の公式ドキュメント。明確なインタビュー、堅牢な計画、tmux ネイティブ実行、永続的な検証。',
     subtitle: 'red-claw コーディングエージェント harness', desc: ['明確なインタビュー、堅牢な計画、tmux ネイティブ実行。', 'deep-interview が計画し、ralplan が批評し、ultragoal が検証します。'],
-    getStarted: 'はじめる', docs: 'ドキュメント', different: 'Gajae-Code が追加するもの',
+    getStarted: 'はじめる', docs: 'ドキュメント', downloadLabel: 'デスクトップ版', different: 'Gajae-Code が追加するもの',
     features: [['1 つの有用なループ', 'deep-interview → ralplan → ultragoal。肥大した skill 群ではなくコンパクトな方法。'], ['tmux ネイティブ実行', 'gjc --tmux は実際の tmux セッションで動作し、Git worktree 隔離も選べます。'], ['ロールエージェント', 'executor、architect、planner、critic がそれぞれ役割を持ち、重要な箇所は読み取り専用レビュー。'], ['永続的な検証', 'ultragoal が実装・改訂・検証・証拠のまとめまで目標を追跡します。']],
     pipeline: 'ワークループ', pipelineDesc: '意図を明確にし、計画を批評し、検証済みの証拠まで進めます。',
     steps: [['deep-interview', '意図を明確化'], ['ralplan', '計画を批評'], ['ultragoal', '実装と検証'], ['team', '任意の並列ワーカー']],
@@ -95,6 +95,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <div className="flex flex-wrap gap-3">
               <Link href={`${prefix}/docs/getting-started`} className="rounded-full bg-fd-primary px-5 py-3 font-semibold text-fd-primary-foreground">{t.getStarted}</Link>
               <Link href={`${prefix}/docs`} className="rounded-full border border-fd-border px-5 py-3 font-semibold">{t.docs}</Link>
+              <Link href={`${prefix}/download`} className="rounded-full border border-fd-border px-5 py-3 font-semibold">{t.downloadLabel}</Link>
             </div>
             <div className="max-w-xl"><CopyInstallCommand command={INSTALL_COMMAND} label={t.install} /></div>
           </div>
